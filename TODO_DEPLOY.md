@@ -12,4 +12,4 @@
 - [x] Push code to GitHub
 
 ## Vercel Preparation
-- [ ] Note: Repo ready for Vercel import (manual step later)
+- [x] Note: Repo ready for Vercel import (manual step later)
