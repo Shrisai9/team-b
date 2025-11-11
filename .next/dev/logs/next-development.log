@@ -1,0 +1,92 @@
+[00:00:04.768] Server  LOG      ✓ Ready in 2.8s
+[00:00:07.968] Server  LOG      ○ Compiling / ...
+[00:00:21.883] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:00.600] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:04.412] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:09.282] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:20.272] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:26.597] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:37.600] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:09.245] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:07:40.314] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:08:44.998] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:55.607] Server  LOG      ✓ Compiled in 193ms
+[00:10:26.879] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:12:24.617] Server  LOG      ✓ Compiled in 154ms
+[00:12:34.014] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:28.539] Server  LOG      ✓ Compiled in 151ms
+[00:13:29.535] Browser ERROR   uncaughtError: ReferenceError: handleSignUp is not defined
+[00:13:46.511] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:13:46.530] Server  LOG      ✓ Compiled in 131ms
+[00:13:47.964] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:16:58.464] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:17:09.852] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:39.524] Browser ERROR   ./src/app/layout.tsx:4:1
+Export createClient doesn't exist in target module
+  2 | import { Inter } from 'next/font/google'
+  3 | import './globals.css'
+> 4 | import { createClient } from '@/lib/supabase'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | const inter = Inter({ subsets: ['latin'] })
+  7 |
+
+The export createClient was not found in module [project]/lib/supabase.ts [app-rsc] (ecmascript).
+Did you mean to import supabase?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+[00:18:48.679] Server  LOG      ✓ Compiled in 253ms
+[00:18:49.530] Browser ERROR   ./lib/supabase.ts:8:17
+Ecmascript file had an error
+   6 | export const supabase = createClient(supabaseUrl, supabaseAnonKey)
+   7 |
+>  8 | export function createClient() {
+     |                 ^^^^^^^^^^^^
+   9 |   return createClient(supabaseUrl, supabaseAnonKey)
+  10 | }
+  11 |
+
+the name `createClient` is defined multiple times
+
+Import traces:
+  #1 [Server Component]:
+    ./lib/supabase.ts
+    ./src/app/layout.tsx
+
+  #2 [Server Component]:
+    ./lib/supabase.ts
+    ./src/app/page.tsx
+[00:18:59.515] Server  LOG      ✓ Compiled in 299ms
+[00:20:20.816] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:20:25.888] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:20:29.949] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:21:56.227] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:22:10.043] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:22:17.403] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:22:22.516] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:22:39.336] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:24:06.849] Server  LOG      ✓ Compiled in 2.1s
+[00:24:45.404] Server  LOG      ✓ Compiled in 288ms
+[00:25:27.173] Server  LOG      ✓ Compiled in 228ms
+[00:27:59.183] Server  LOG      ✓ Compiled in 109ms
+[00:28:16.138] Server  LOG      ✓ Compiled in 287ms
+[00:28:31.819] Server  LOG      ✓ Compiled in 317ms
+[00:29:06.960] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:31:32.179] Server  LOG      ✓ Compiled in 151ms
+[00:31:51.255] Server  LOG      ✓ Compiled in 288ms
+[00:34:15.462] Server  LOG      ✓ Compiled in 292ms
+[00:34:55.273] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:43:52.612] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:44:54.017] Server  LOG      ✓ Compiled in 125ms
+[00:45:42.799] Server  LOG      ✓ Compiled in 166ms
+[00:46:26.942] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:46:37.349] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:48:24.413] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:48:24.659] Browser WARN    Image with src "/images/team/full_team.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:54:46.377] Server  LOG      ✓ Compiled in 166ms
+[00:55:24.382] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:55:24.658] Browser WARN    Image with src "/images/team/full_team.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:55:55.564] Server  LOG      ✓ Compiled in 173ms
+[00:57:19.141] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:57:24.038] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold

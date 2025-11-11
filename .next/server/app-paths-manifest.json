@@ -1,0 +1,14 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/admin/fixtures/page": "app/admin/fixtures/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/admin/players/page": "app/admin/players/page.js",
+  "/admin/results/page": "app/admin/results/page.js",
+  "/contact/page": "app/contact/page.js",
+  "/fixtures/page": "app/fixtures/page.js",
+  "/page": "app/page.js",
+  "/players/page": "app/players/page.js",
+  "/results/page": "app/results/page.js",
+  "/youtube/page": "app/youtube/page.js"
+}

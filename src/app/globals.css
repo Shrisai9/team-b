@@ -1,0 +1,153 @@
+@reference "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #16213e 100%);
+    background-attachment: fixed;
+  }
+}
+
+@layer components {
+  .card {
+    background-color: rgba(31, 41, 55, 0.5);
+    backdrop-filter: blur(4px);
+    border: 1px solid #374151;
+    border-radius: 0.75rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    transition: all 0.3s;
+  }
+  .card:hover {
+    box-shadow: 0 0 20px rgba(255, 0, 64, 0.5);
+  }
+
+  .btn-primary {
+    background: linear-gradient(to right, #ff0040, #d40033);
+    color: white;
+    font-weight: bold;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s;
+  }
+  .btn-primary:hover {
+    box-shadow: 0 0 20px rgba(255, 0, 64, 0.5);
+    transform: scale(1.05);
+  }
+
+  .btn-secondary {
+    background-color: #374151;
+    color: #ff0040;
+    border: 1px solid #ff0040;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    transition: all 0.3s;
+  }
+  .btn-secondary:hover {
+    background-color: #ff0040;
+    color: white;
+  }
+
+  .text-glow {
+    text-shadow: 0 0 10px #ff0040, 0 0 20px #ff0040, 0 0 30px #ff0040;
+  }
+
+  .neon-border {
+    box-shadow: 0 0 5px #ff0040, inset 0 0 5px #ff0040;
+  }
+
+  .animate-pulse-neon {
+    animation: pulse-neon 2s infinite;
+  }
+
+  .gradient-text {
+    background: linear-gradient(45deg, #ff0040, #d40033, #ff0040);
+    background-size: 200% 200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: gradient-shift 3s ease-in-out infinite;
+  }
+}
+
+@layer utilities {
+  .neon-red {
+    color: #ff0040;
+  }
+  .neon-border {
+    border-color: #ff0040;
+  }
+  .neon-bg {
+    background-color: #ff0040;
+  }
+  .neon-text {
+    color: #ff0040;
+  }
+  .shadow-neon {
+    box-shadow: 0 0 20px rgba(255, 0, 64, 0.5);
+  }
+}
+
+@keyframes pulse-neon {
+  0%, 100% {
+    box-shadow: 0 0 5px #ff0040, 0 0 10px #ff0040, 0 0 15px #ff0040;
+  }
+  50% {
+    box-shadow: 0 0 10px #ff0040, 0 0 20px #ff0040, 0 0 30px #ff0040;
+  }
+}
+
+@keyframes gradient-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes nav-glow {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(255, 0, 64, 0.3), 0 0 10px rgba(255, 0, 64, 0.2), 0 0 15px rgba(255, 0, 64, 0.1);
+  }
+  50% {
+    box-shadow: 0 0 10px rgba(255, 0, 64, 0.5), 0 0 20px rgba(255, 0, 64, 0.3), 0 0 30px rgba(255, 0, 64, 0.2);
+  }
+}
+
+@keyframes slide-in {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.nav-link {
+  animation: slide-in 0.5s ease-out forwards;
+  text-decoration: none !important;
+}
+
+.nav-link:nth-child(1) { animation-delay: 0.1s; }
+.nav-link:nth-child(2) { animation-delay: 0.2s; }
+.nav-link:nth-child(3) { animation-delay: 0.3s; }
+.nav-link:nth-child(4) { animation-delay: 0.4s; }
+.nav-link:nth-child(5) { animation-delay: 0.5s; }
+.nav-link:nth-child(6) { animation-delay: 0.6s; }
+.nav-link:nth-child(7) { animation-delay: 0.7s; }
+
+.nav-link:hover {
+  text-decoration: none !important;
+  transform: translateY(-2px);
+}
