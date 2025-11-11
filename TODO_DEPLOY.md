@@ -1,15 +1,15 @@
 # Deployment TODO List
 
 ## Git Setup
-- [ ] Clean up .gitignore (remove duplicate node_modules)
-- [ ] Initialize Git repository
-- [ ] Add all files to Git
-- [ ] Commit initial changes
+- [x] Clean up .gitignore (remove duplicate node_modules)
+- [x] Initialize Git repository
+- [x] Add all files to Git
+- [x] Commit initial changes
 
 ## GitHub Publishing
-- [ ] Check if GitHub CLI (gh) is installed; install if necessary
-- [ ] Create new public GitHub repository
-- [ ] Push code to GitHub
+- [x] Check if GitHub CLI (gh) is installed; install if necessary
+- [x] Create new public GitHub repository
+- [x] Push code to GitHub
 
 ## Vercel Preparation
 - [ ] Note: Repo ready for Vercel import (manual step later)
